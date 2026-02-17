@@ -1,0 +1,159 @@
+.page {
+  max-width: 700px;
+}
+
+.header {
+  margin-bottom: 1.5rem;
+}
+
+.title {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.subtitle {
+  margin: 0.35rem 0 0;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.select {
+  padding: 0.25rem 0.5rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: var(--text);
+  font-size: 0.9rem;
+}
+
+.error {
+  padding: 1rem;
+  background: rgba(239, 68, 68, 0.15);
+  border: 1px solid var(--danger);
+  border-radius: var(--radius);
+  color: #fca5a5;
+  margin-bottom: 1rem;
+}
+
+.loading {
+  color: var(--text-muted);
+  padding: 2rem;
+}
+
+.summary {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.totalLabel {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.totalValue {
+  font-size: 1.5rem;
+  font-weight: 600;
+  font-family: var(--font-mono);
+}
+
+.chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 1rem;
+  height: 200px;
+  margin-bottom: 0.5rem;
+}
+
+.barWrap {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 80px;
+}
+
+.bar {
+  width: 100%;
+  max-width: 60px;
+  min-height: 4px;
+  border-radius: 4px 4px 0 0;
+  transition: height 0.3s;
+}
+
+.barWrap[data-variant="low"] .bar {
+  background: var(--success);
+}
+
+.barWrap[data-variant="mid"] .bar {
+  background: var(--warn);
+}
+
+.barWrap[data-variant="high"] .bar {
+  background: var(--danger);
+}
+
+.barWrap[data-variant="muted"] .bar {
+  background: var(--text-muted);
+}
+
+.barLabel {
+  margin-top: 0.5rem;
+  text-align: center;
+  font-size: 0.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.barBucket {
+  font-weight: 600;
+}
+
+.barCount {
+  font-family: var(--font-mono);
+  color: var(--text-muted);
+}
+
+.barPct {
+  color: var(--text-muted);
+}
+
+.legend {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.legend span[data-variant="low"] {
+  color: var(--success);
+}
+
+.legend span[data-variant="mid"] {
+  color: var(--warn);
+}
+
+.legend span[data-variant="high"] {
+  color: var(--danger);
+}
+
+.hint {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.link {
+  color: var(--accent);
+}
+
+.hint code {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  background: var(--bg-secondary);
+  padding: 0.1rem 0.3rem;
+  border-radius: 4px;
+}
